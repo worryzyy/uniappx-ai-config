@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm uninstall:*)",
+      "WebSearch",
+      "WebFetch(domain:www.bt.cn)",
+      "Bash(find:*)",
+      "Bash(cat:*)",
+      "Bash(mkdir:*)",
+      "Bash(dir:*)",
+      "Bash(if [ -d \"e:\\HUAWEI\\demo_uniapp\\MyBt\\.cursor\" ])",
+      "Bash(then find \"e:\\HUAWEI\\demo_uniapp\\MyBt\\.cursor\" -type f)",
+      "Bash(else find \"e:/HUAWEI/demo_uniapp/MyBt/.cursor\" -type f)",
+      "Bash(fi)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
